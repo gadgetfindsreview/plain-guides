@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mesh or extender: the difference shows up in one measurement</title>
+<meta name="description" content="An extender and a mesh node both repeat a signal. They differ in what happens to the traffic, and the difference is measurable in a single test.">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<main>
+<p class="crumb"><a href="../">Plain Guides</a></p>
+<h1>Mesh or extender: the difference shows up in one measurement</h1>
+<p>An extender and a mesh node both repeat a signal. They differ in what happens to the traffic, and the difference is measurable in a single test.</p>
+<p>An extender takes the existing signal and retransmits it on the same radio. Every packet that crosses it is carried twice, so the throughput at the far end is roughly halved. This is not a fault and no setting fixes it.</p>
+<p>A mesh node with a dedicated backhaul carries traffic to the main unit on a separate channel or a separate radio band, so the halving does not happen. On a mesh system without a dedicated backhaul, it does.</p>
+<p>The test: stand where the signal is weak, run a speed test on the main network, then run it again connected to the extender or the far node. If the second number is about half the first, you are seeing the repeat penalty. If it is close to the first, the backhaul is doing its job.</p>
+<p>Two more things decide the outcome more than the hardware. Where the extender sits matters more than what it cost, because it has to be in a place where the original signal is still good. And a wired connection between the two units removes the question entirely.</p>
+<p>There is a longer version with the garage and garden cases at <a href="https://homewifi.gufx.xyz/wifi-mesh-vs-extender/">wifi mesh versus extender</a>.</p>
+</main>
+</body>
+</html>
