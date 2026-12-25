@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Plain Guides - the guides</title>
+<meta name="description" content="The guides: return windows, a dryer that runs cold, cycling a fish tank, and mesh versus extender.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+<p class="crumb"><a href="./">Plain Guides</a></p>
+<ul>
+<li><a href="#notion">What a return window actually is, and why the receipt is not the thing that starts it</a></li>
+<li><a href="#weebly">A dryer that runs but stays cold: the order to check things in</a></li>
+<li><a href="#strikingly">Cycling a tank: what the readings mean, and when it is done</a></li>
+<li><a href="#webflow">Mesh or extender: the difference shows up in one measurement</a></li>
+</ul>
+<hr>
+<section id="notion">
+<h2>What a return window actually is, and why the receipt is not the thing that starts it</h2>
+<p>Most people believe the clock on a return begins when the parcel arrives. It usually begins earlier, and the difference is often the whole window.</p>
+<p>Three events get confused with each other:</p>
+<ul><li><strong>The order date.</strong> When money moved. Rarely the trigger, except for subscriptions.</li><li><strong>The dispatch date.</strong> When the seller handed the parcel to a carrier. Some policies count from here.</li><li><strong>The delivery date.</strong> When it reached you or a neighbour or a safe place. This is the one most policies name, and the one you can prove with a tracking scan.</li></ul>
+<p>The practical consequence is small but decisive: if a policy runs thirty days from dispatch, a slow carrier eats a week of your window before the box is open. If it runs thirty days from delivery, you have the full month.</p>
+<p>Two things worth doing the day a parcel lands. Photograph the label and the box before opening it, because a damaged item is a claim about condition as much as about the product. And keep the dispatch email, not just the order confirmation, because that is the date a seller will point at when the two of you disagree about which clock applies.</p>
+<p>Nothing here is legal advice, and policies differ by state and by seller. The general shape holds: find which date the policy names, then prove that date.</p>
+<p>If you want the state-by-state version of how long you have and which deadline applies, there is a plain-English breakdown at <a href="https://consumerrights.gufx.xyz/how-long-to-return/">how long do you have to return something in the US</a>.</p>
+</section>
+<hr>
+<section id="weebly">
+<h2>A dryer that runs but stays cold: the order to check things in</h2>
+<p>The drum turns, the timer counts down, and the clothes come out damp and cool. This is the most common dryer fault and the least mysterious once you accept that &quot;running&quot; only proves the motor works.</p>
+<p>Check in this order, cheapest first.</p>
+<p><strong>The setting.</strong> Air-fluff and low-heat cycles exist and get selected by accident. One look at the dial before anything is unplugged.</p>
+<p><strong>The vent.</strong> A blocked vent is behind most of the other faults. Pull the dryer out, disconnect the duct, and look inside it with a torch. Lint felted into a solid sheet is common and it also lengthens drying time before it stops heat entirely.</p>
+<p><strong>The two breakers.</strong> An electric dryer runs on two circuits. One can trip while the other holds, which leaves the drum turning on a single leg and the heating element dead. Open the panel and look at both, not just the one labelled dryer.</p>
+<p><strong>The thermal fuse.</strong> A one-shot part on the exhaust path. It fails open when the dryer has overheated, which usually means the vent was blocked first. It does not reset.</p>
+<p><strong>The element or the igniter.</strong> Only after the four above. On a gas dryer the igniter glows and the valve opens; on an electric one the element reads continuity.</p>
+<p>The vent is the one worth checking twice, because it is both a cause and a fire risk, and because the second visit is free.</p>
+<p>If you want the fault sequence written out with the measurements, <a href="https://homerepair.gufx.xyz/dryer-runs-but-will-not-heat/">the dryer guide</a> covers the vent, the breakers and the heat circuit in that order.</p>
+</section>
+<hr>
+<section id="strikingly">
+<h2>Cycling a tank: what the readings mean, and when it is done</h2>
+<p>New tank syndrome is not a stage a tank passes through on a calendar. It is what the water does while two colonies of bacteria establish themselves, and it ends when the readings say it ends.</p>
+<p><strong>Day one.</strong> Water goes in, conditioner goes in, and the readings are all zero because there is nothing alive to produce waste yet.</p>
+<p><strong>The first spike.</strong> Ammonia appears as soon as fish are in, or as soon as you feed an empty tank to feed the bacteria. It climbs, and it is toxic.</p>
+<p><strong>The second spike.</strong> As ammonia falls, nitrite rises. This is the longer and less forgiving stage. Nitrite is the one that makes fish gasp at the surface.</p>
+<p><strong>The fall.</strong> Nitrate appears and both spikes drop to zero. That is the cycle closing.</p>
+<p>The mistake is treating a zero reading as the finish line. A zero ammonia reading on day three means the colony has not started, not that it has finished. Test both ammonia and nitrite, and only call it cycled when a dose of ammonia disappears within a day and nitrite stays at zero.</p>
+<p>Water changes during the cycle slow it down rather than help it, unless the readings are high enough to harm the fish. That line is in the guide rather than in this note.</p>
+<p>The day-by-day version, with the readings that mean done, is at <a href="https://fishkeeping.gufx.xyz/how-to-cycle-a-fish-tank/">how to cycle a fish tank</a>.</p>
+</section>
+<hr>
+<section id="webflow">
+<h2>Mesh or extender: the difference shows up in one measurement</h2>
+<p>An extender and a mesh node both repeat a signal. They differ in what happens to the traffic, and the difference is measurable in a single test.</p>
+<p>An extender takes the existing signal and retransmits it on the same radio. Every packet that crosses it is carried twice, so the throughput at the far end is roughly halved. This is not a fault and no setting fixes it.</p>
+<p>A mesh node with a dedicated backhaul carries traffic to the main unit on a separate channel or a separate radio band, so the halving does not happen. On a mesh system without a dedicated backhaul, it does.</p>
+<p>The test: stand where the signal is weak, run a speed test on the main network, then run it again connected to the extender or the far node. If the second number is about half the first, you are seeing the repeat penalty. If it is close to the first, the backhaul is doing its job.</p>
+<p>Two more things decide the outcome more than the hardware. Where the extender sits matters more than what it cost, because it has to be in a place where the original signal is still good. And a wired connection between the two units removes the question entirely.</p>
+<p>There is a longer version with the garage and garden cases at <a href="https://homewifi.gufx.xyz/wifi-mesh-vs-extender/">wifi mesh versus extender</a>.</p>
+</section>
+<footer>Plain Guides.</footer>
+</main>
+</body>
+</html>
