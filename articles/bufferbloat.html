@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Why video calls freeze while the speed test says the line is fine</title>
+<meta name="description" content="A speed test measures throughput with nothing else happening. A call needs small packets to arrive on time. The gap between those two things has a name, a test and a fix.">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<main>
+<p class="crumb"><a href="../">Plain Guides</a></p>
+<h1>Why video calls freeze while the speed test says the line is fine</h1>
+<p>The line tests at 300 megabits down and the call still freezes, goes robotic, and drops the video while the audio carries on. The instinct is to blame the connection, order more of it, and find the problem unchanged on the faster plan. The speed test is not lying. It is answering a different question.</p>
+<h2>What a speed test measures, and what a call needs</h2>
+<p>A speed test moves as much data as it can, in one direction, for a few seconds, and reports the average. That is throughput. It tells you the width of the pipe.</p>
+<p>A call does something else. It sends small packets in both directions, twenty or fifty times a second, and it needs each one to arrive within roughly 150 milliseconds. Late is the same as lost. A call can be perfect on a line with 2 megabits of capacity and unusable on a line with 500, because the thing it needs is timing, not width.</p>
+<h2>Where the delay comes from</h2>
+<p>Every router and modem holds a queue of packets waiting for their turn on the line. When the line is idle the queue is empty and a packet goes straight out. When something else is using the upstream, a backup, a cloud photo sync, a game update, a phone uploading video, packets wait in that queue.</p>
+<p>A cheap queue is a deep one: it holds everything and sends it in order. That is fine for a file transfer and terrible for a call, because the call's small packets sit behind a megabyte of somebody else's upload. The queue drains, the delay grows, and the call freezes while the speed test, run on its own, still reports full speed.</p>
+<p>The name for this is bufferbloat. The fix is not more bandwidth. It is a smarter queue.</p>
+<h2>The test that takes two minutes</h2>
+<p>Start a large upload from a computer on the same network, a big video to a cloud drive will do. While it runs, watch the video call, or run a ping to any address and watch the time in milliseconds.</p>
+<p>If the ping sits at 15 milliseconds when the line is idle and climbs past 300 while the upload runs, that is the fault, and it is in your router rather than in your provider. If the ping stays flat and the call still breaks, the problem is somewhere else, usually the Wi-Fi link between the device and the router.</p>
+<p>To separate those two, repeat the test with the computer on a cable. Cable good and Wi-Fi bad means the air is the problem, not the queue.</p>
+<h2>What actually fixes it</h2>
+<p>Most of the fix is one setting on the router, called SQM, Smart Queue, QoS or Cake depending on the brand. It manages the queue so that a large transfer cannot starve a small packet, and the algorithm most of them use is described in <a href="https://www.rfc-editor.org/rfc/rfc8290.html">RFC 8290</a>, the standard for the fq_codel queue.</p>
+<p>Where the router has no such setting, the working substitute is to cap the upload in the router at about ninety per cent of what the line actually delivers. It sounds wrong to make the line slower on purpose. What it does is keep the queue short, and a short queue is what a call needs.</p>
+<p>Two things that are not fixes, though they are often sold as ones: a faster plan, which raises the ceiling without shortening the queue, and a new router with more antennas, which helps the Wi-Fi half and does nothing for the queue.</p>
+<p>If the delay only shows up on Wi-Fi, the queue is not your problem and the fix is different. The fuller version, with the Wi-Fi side and the settings by router type, is at <a href="https://homewifi.gufx.xyz/calls-freeze-while-the-speed-test-looks-perfect/">calls freeze while the speed test looks perfect</a>.</p>
+</main>
+</body>
+</html>
