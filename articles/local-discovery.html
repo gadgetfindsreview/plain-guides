@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Everything is on the Wi-Fi and nothing can find anything else</title>
+<meta name="description" content="The internet works, the printer does not appear, casting finds no TV and the laptop cannot see the phone. Four causes, and the two-minute test that says which one you have.">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<main>
+<p class="crumb"><a href="../">Plain Guides</a></p>
+<h1>Everything is on the Wi-Fi and nothing can find anything else</h1>
+<p>Every device shows full bars, the browser loads pages instantly, and the printer is still invisible. The TV does not appear in the cast list. The laptop cannot see the phone. Nothing is broken: the devices are on the network but not on the same network, or they are on it and not allowed to speak to each other.</p>
+<h2>How a device finds another device at home</h2>
+<p>When you ask a phone to print, it does not search the internet. It asks the local network a question by name, in a form that every device on the segment can hear, and waits for the printer to answer. That asking is multicast, and it is defined in <a href="https://www.rfc-editor.org/rfc/rfc6762.html">RFC 6762</a>, the standard for multicast DNS.</p>
+<p>Almost every discovery feature on a home network rests on that one mechanism: AirPrint, Chromecast, AirPlay, DLNA, network scanners, file sharing between a laptop and a phone. So when discovery fails and the internet works, the fault is almost always in whether that question is getting through.</p>
+<h2>One: the two devices are not on the same network</h2>
+<p>A guest network is a separate network with a wall around it, by design. So is the "internet only" or "isolated" mode some routers put on a guest SSID. A printer on the main network and a phone on the guest network cannot see each other, and that is the feature working, not failing.</p>
+<p>The same thing happens with a mesh system that runs its own subnet behind the main router, and with a powerline adapter that creates one.</p>
+<h2>Two: client isolation is switched on</h2>
+<p>Client isolation, sometimes called AP isolation or privacy separation, stops wireless devices on the same network from talking to each other. It is common on guest networks and on routers handed out by internet providers, and it is on by default in some of them.</p>
+<p>With isolation on, every device can reach the internet and nothing can reach anything else. Printing, casting and local file transfer all stop working at once, which is the pattern to look for: if all local discovery fails together, this is the first suspect.</p>
+<h2>Three: the bands are separated</h2>
+<p>Some routers put the 2.4 GHz and 5 GHz radios on separate names, and a few treat them as separate networks rather than one. If the printer only knows the 2.4 GHz network and the phone is on the 5 GHz one, they may be unable to hear each other even though both say they are online.</p>
+<p>The fix is to put both devices on the same name and the same band, or to turn on band steering if the router has it.</p>
+<h2>Four: the device is asleep or on a different profile</h2>
+<p>A printer that goes into deep sleep can stop answering the discovery question and still wake up when you print to its address directly. A laptop on a "public" network profile blocks discovery by default, and a phone with a VPN running may route the local question out of the tunnel instead of onto the network.</p>
+<h2>The two-minute test</h2>
+<p>Find the device's IP address, usually printed on a label or shown on its own screen, and open that address in a browser. If the printer's page loads, the network is fine and discovery is what is broken. If it does not load, the devices are on different networks or separated, and the rest of this page is about finding which.</p>
+<p>Then compare the first three numbers of each device's address. A phone on 192.168.1.x and a printer on 192.168.50.x are on different networks even if they share a Wi-Fi name.</p>
+<h2>What usually fixes it</h2>
+<p>Put both devices on the same network name, with guest mode off and client isolation off. Then restart the router once, because some routers only apply the change on reboot. If it still fails, the router is separating traffic for a reason you cannot see in its own settings, and the fuller version, with the per-brand settings and the mesh cases, is at <a href="https://homewifi.gufx.xyz/everything-connects-nothing-talks/">everything connects and nothing talks</a>.</p>
+</main>
+</body>
+</html>
