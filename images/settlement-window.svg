@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="300" viewBox="0 0 720 300" role="img" aria-label="When money can move between 31 December 2026 and 4 January 2027">
+  <rect width="720" height="300" fill="#ffffff"/>
+  <text x="24" y="40" font-family="Georgia, 'Times New Roman', serif" font-size="22" fill="#111">When money can move</text>
+  <text x="24" y="66" font-family="Georgia, 'Times New Roman', serif" font-size="15" fill="#444">31 December 2026 to 4 January 2027, in Federal Reserve business days</text>
+
+  <!-- axis -->
+  <line x1="24" y1="150" x2="696" y2="150" stroke="#999" stroke-width="1"/>
+
+  <!-- Thu 31 -->
+  <rect x="40" y="110" width="112" height="40" fill="#1f4e5f"/>
+  <text x="96" y="104" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#111">Thu 31 Dec</text>
+  <text x="96" y="135" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#ffffff">business day</text>
+  <text x="96" y="175" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#444">cut-off, then closed</text>
+
+  <!-- Fri 1 -->
+  <rect x="168" y="110" width="112" height="40" fill="#b23a2f"/>
+  <text x="224" y="104" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#111">Fri 1 Jan</text>
+  <text x="224" y="135" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#ffffff">Fed holiday</text>
+  <text x="224" y="175" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#444">no settlement</text>
+
+  <!-- Sat 2 -->
+  <rect x="296" y="110" width="112" height="40" fill="#c9ccd1"/>
+  <text x="352" y="104" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#111">Sat 2 Jan</text>
+  <text x="352" y="135" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#333">weekend</text>
+  <text x="352" y="175" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#444">no settlement</text>
+
+  <!-- Sun 3 -->
+  <rect x="424" y="110" width="112" height="40" fill="#c9ccd1"/>
+  <text x="480" y="104" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#111">Sun 3 Jan</text>
+  <text x="480" y="135" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#333">weekend</text>
+  <text x="480" y="196" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#b23a2f">9 p.m. ET: Monday's</text>
+  <text x="480" y="212" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#b23a2f">window opens</text>
+
+  <!-- Mon 4 -->
+  <rect x="552" y="110" width="128" height="40" fill="#1f4e5f"/>
+  <text x="616" y="104" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#111">Mon 4 Jan</text>
+  <text x="616" y="135" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#ffffff">next business day</text>
+  <text x="616" y="175" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#444">settles, closes 7 p.m. ET</text>
+
+  <!-- arrow under -->
+  <path d="M40 236 L696 236" stroke="#1f4e5f" stroke-width="2" fill="none"/>
+  <path d="M696 236 l-10 -5 l0 10 z" fill="#1f4e5f"/>
+  <text x="40" y="262" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#333">Money sent after the 31 December cut-off waits here, then moves in the first group on Monday.</text>
+  <text x="40" y="282" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#666">Source: Federal Reserve Board K.8; Federal Reserve Financial Services operating hours.</text>
+</svg>
